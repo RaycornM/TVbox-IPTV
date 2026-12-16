@@ -1,8 +1,5 @@
 # 说明：
-所有源均来自互联网，自用配置仓库，随缘维护，发现频道失效找到可替换的就会更新
-（如果发现有频道失效也可以提交issue，虽然随缘维护但是github还是经常看的😇）
-<br>
-最近ipv4不卡顿或者有效的比较难找了，所以增加了ipv6
+所有源均来自互联网，自用配置仓库，随缘维护
 
 ## tvbox直播源链接：
 
@@ -20,7 +17,6 @@ http://tonkiang.us
 
 ## 在线直播源转换工具
 
-~~https://guihet.com/tvlistconvert.html（突然要安装额外提供的安全插件才允许进入网页，所以排除，不介意可以尝试）~~<br>
 https://iptv-search.com/zh-hans/m3u2txt<br>
 https://sankei.mo/z.html
 
@@ -29,6 +25,9 @@ https://gh-proxy.com/#google_vignette
 
 ### 记录
 >记录一下修复/更新/删除了什么
+
+* 2026.12.16
+修复部分卫视频道
 
 * 2026.11.19
 修复部分频道
